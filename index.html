@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breathe — póster en profundidad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<main class="track" id="track">
+  <div class="stage">
+    <div class="world" id="world">
+
+      <section class="layer" data-z="0">
+        <article class="poster">
+          <header><span>Pink Floyd</span><span>1973</span></header>
+          <h1>Breathe</h1>
+          <p class="sub">in the air</p>
+          <div class="strip"></div>
+          <footer>Scroll</footer>
+        </article>
+      </section>
+
+      <section class="layer" data-z="-700">
+        <div class="card" style="--c:#e5383b"></div>
+      </section>
+      <section class="layer" data-z="-1400">
+        <div class="card" style="--c:#f4a259"></div>
+      </section>
+      <section class="layer" data-z="-2050">
+        <div class="card" style="--c:#5fb49c"></div>
+      </section>
+      <section class="layer" data-z="-2650">
+        <div class="card" style="--c:#3a86ff"></div>
+      </section>
+
+      <section class="layer" data-z="-3300">
+        <div class="album">
+          <img src="The_Dark_Side_of_the_Moon_cover.jpeg" alt="Portada de The Dark Side of the Moon, de Pink Floyd">
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<audio id="song" src="breathe.mp3" loop preload="auto"></audio>
+<script src="main.js"></script>
+</body>
+</html>
